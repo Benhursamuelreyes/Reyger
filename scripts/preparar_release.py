@@ -15,9 +15,9 @@ Genera en ``<salida>``:
   ``…/releases/latest/download/Reyger-Windows.msi`` del README apunte siempre
   a la última versión sin editarlo en cada release;
 * ``SHA256SUMS.txt`` con la huella de todos ellos;
-* ``NOTAS.md``: la sección de la versión en ``CHANGELOG`` más la tabla de
-  descargas. Si el CHANGELOG no tiene la sección, falla: así no se publica
-  una versión sin sus notas.
+* ``NOTAS.md``: el aviso de versión beta, la sección de la versión en
+  ``CHANGELOG`` y la tabla de descargas. Si el CHANGELOG no tiene la
+  sección, falla: así no se publica una versión sin sus notas.
 """
 
 import hashlib
@@ -27,6 +27,12 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 REPO = "Benhursamuelreyes/Reyger"
+
+#: Aviso que encabeza las notas de cada release (el mismo que el README).
+AVISO = """> [!WARNING]
+> **Versión beta en desarrollo. No apta para facturación real: no cumple
+> todavía el RD 1007/2023 (Verifactu) y no dispone de declaración
+> responsable.**"""
 
 #: (carpeta del artefacto, patrón, nombre fijo, plataforma, descripción)
 INSTALADORES = (
@@ -96,7 +102,9 @@ def preparar(dist, tag, salida, changelog=RAIZ / "CHANGELOG"):
     sumas = "".join(f"{sha256(salida / nombre)}  {nombre}\n" for nombre in publicados)
     (salida / "SHA256SUMS.txt").write_text(sumas, encoding="utf-8")
 
-    cuerpo = f"""{notas}
+    cuerpo = f"""{AVISO}
+
+{notas}
 
 ### Descarga
 

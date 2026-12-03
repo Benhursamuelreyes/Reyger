@@ -1,14 +1,18 @@
 # Reyger
 
+> [!WARNING]
+> **Versión beta en desarrollo. No apta para facturación real: no cumple
+> todavía el RD 1007/2023 (Verifactu) y no dispone de declaración
+> responsable.**
+
 [![Build](https://github.com/Benhursamuelreyes/Reyger/actions/workflows/build.yml/badge.svg)](https://github.com/Benhursamuelreyes/Reyger/actions/workflows/build.yml)
 [![Versión](https://img.shields.io/github/v/release/Benhursamuelreyes/Reyger?label=versión)](https://github.com/Benhursamuelreyes/Reyger/releases/latest)
 [![Licencia](https://img.shields.io/badge/licencia-MIT-green.svg)](./LICENSE)
 
 **Reyger** es un sistema de ventas y facturación **multiplataforma (POS)**
 desarrollado en Python con Tkinter. Genera facturas en PDF, tickets de
-80 mm, presupuestos y albaranes; incluye códigos QR de verificación,
-gestión de inventario y métodos de pago. Disponible para **Windows,
-macOS y Linux**.
+80 mm, presupuestos y albaranes; incluye gestión de inventario y métodos
+de pago. Disponible para **Windows, macOS y Linux**.
 
 > En desarrollo activo: si encuentras un error, consulta
 > [Problemas frecuentes](#problemas-frecuentes) y
@@ -19,8 +23,8 @@ macOS y Linux**.
 
 ## Características principales
 
-- **Facturación VeriFACTU** — Facturas con cumplimiento normativo español,
-  códigos QR de verificación y auditoría en base de datos.
+- **VeriFACTU (en desarrollo)** — Registro encadenado de facturas y
+  exportación a XML. Todavía no cumple la normativa.
 - **PDF profesional** — Facturas, presupuestos y albaranes listos para
   imprimir o enviar.
 - **Tickets de 80 y 58 mm** — Para impresoras térmicas, con logotipo.

@@ -68,10 +68,22 @@ def test_notas_salen_de_la_seccion_del_changelog(dist, tmp_path):
     salida = tmp_path / "salida"
     preparar_release.preparar(raiz, "v1.3.0", salida, changelog)
     notas = (salida / "NOTAS.md").read_text(encoding="utf-8")
-    assert notas.startswith("FEATURE: algo nuevo.")
+    assert notas.startswith(preparar_release.AVISO + "\n\nFEATURE: algo nuevo.")
     assert "FIX: otra cosa." not in notas  # solo la sección de esta versión
     assert "releases/download/v1.3.0/Reyger-1.3.0.msi" in notas
     assert "SHA256SUMS.txt" in notas
+
+
+def test_el_aviso_de_beta_es_el_mismo_en_el_readme_y_en_las_notas():
+    """README y notas de release avisan de que no es apta para facturar."""
+    with open(os.path.join(os.path.dirname(__file__), "..", "README.md"),
+              encoding="utf-8") as f:
+        readme = f.read()
+    assert readme.startswith("# Reyger\n\n" + preparar_release.AVISO)
+    texto = " ".join(preparar_release.AVISO.replace(">", " ").split())
+    assert ("Versión beta en desarrollo. No apta para facturación real: no cumple "
+            "todavía el RD 1007/2023 (Verifactu) y no dispone de declaración "
+            "responsable.") in texto
 
 
 def test_falla_sin_seccion_en_el_changelog(dist, tmp_path):
