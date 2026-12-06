@@ -3,7 +3,7 @@
 ## ✅ ESTADO FINAL
 
 ```
-✔️ #1 - Factura VeriFACTU (Hacienda España)     → facturas_verifactu.py
+✔️ #1 - Factura VeriFACTU (en desarrollo)       → facturas_verifactu.py
 ✔️ #2 - Factura Simplificada (Ticket 80mm)      → tickets.py  
 ✔️ #3 - Albarán de Entrega                      → albaranes.py
 ✔️ #4 - Métodos de Pago (Efectivo/Tarjeta/Mixto)→ ventas.py (modificado)
@@ -18,7 +18,7 @@
 
 | Archivo | Líneas | Descripción |
 |---------|--------|-------------|
-| `facturas_verifactu.py` | 450+ | Facturas VeriFACTU con QR |
+| `facturas_verifactu.py` | 450+ | Facturas VeriFACTU con QR (en desarrollo, no apto para facturación real) |
 | `tickets.py` | 300+ | Tickets 80mm térmicos |
 | `albaranes.py` | 350+ | Albaranes con firma |
 | `presupuestos.py` | 500+ | Módulo presupuestos completo |
@@ -73,7 +73,7 @@ Los cambios a `ventas.py` y `container.py` ya están implementados.
 
 ## 💡 EJEMPLOS DE USO (Código copiar-pegar)
 
-### 1️⃣ Generar Factura VeriFACTU
+### 1️⃣ Generar Factura VeriFACTU (en desarrollo)
 
 ```python
 from facturasverifactu import FacturaVeriFACTU

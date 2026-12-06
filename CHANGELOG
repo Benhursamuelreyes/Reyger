@@ -1,5 +1,17 @@
 Changelog content
 
+## Sin publicar
+
+### Correcciones
+
+- **Sin afirmaciones de cumplimiento**: Reyger está en desarrollo y no es
+  apto para facturación real. La factura en PDF ya no lleva «VeriFACTU» en
+  el subtítulo ni el pie sobre el artículo 34 de la Ley 37/1992 y la
+  normativa de la Agencia Tributaria. En Ajustes, la sección y la casilla de
+  VeriFactu indican «(en desarrollo)», y la exportación XML, «experimental, no
+  válido para la AEAT». Documentación corregida igual. Sin cambios de
+  funcionamiento ni de base de datos.
+
 ## v1.3.0 (2026-10-28)
 
 FEATURE: «Ver facturas», modo pruebas y facturas que distinguen borrador,
@@ -734,6 +746,7 @@ no se inyectaba en la ruta correcta); corregido en **v2.0.0-beta.6**.
 ## v2.0.0-beta.1 (2026-07-31)
 **Novedades**
 
-- Primera beta pública de **Reyger**: facturación VeriFACTU con códigos QR,
+- Primera beta pública de **Reyger**: facturación VeriFACTU con códigos QR
+  (entonces anunciado así; no cumplía ni cumple la normativa),
   PDF con ReportLab, tickets de 80 mm, inventario, albaranes, presupuestos
   e instaladores `.msi`, `.dmg` y `.AppImage`.

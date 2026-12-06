@@ -253,7 +253,7 @@ pip uninstall qrcode reportlab pywin32 Pillow ttkthemes -y
 
 Una vez completados todos los pasos:
 
-✅ Facturas VeriFACTU con QR  
+✅ Facturas VeriFACTU con QR (en desarrollo, no apto para facturación real)  
 ✅ Tickets de 80mm  
 ✅ Albaranes de entrega  
 ✅ Métodos de pago integrados  

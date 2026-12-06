@@ -24,9 +24,9 @@ pip install cups
 ## 📦 ARCHIVOS NUEVOS CREADOS
 
 ### 1. `facturas_verifactu.py`
-**Genera facturas VeriFACTU conformes a Hacienda España**
-- Clase `FacturaVeriFACTU`: Genera PDFs con estructura legal
-- Incluye código QR de verificación
+**Genera facturas VeriFACTU (en desarrollo, no apto para facturación real)**
+- Clase `FacturaVeriFACTU`: Genera PDFs de factura
+- Incluye un código QR (en desarrollo: no válido para la AEAT)
 - Guarda auditoría en BD en tabla `facturas_verifactu`
 
 **Uso en código:**
@@ -310,7 +310,7 @@ Se agregan columnas:
 
 ## 🎯 GUÍA DE COLOCAR LAS FUNCIONALIDADES EN ACCIÓN
 
-### 1️⃣ Factura VeriFACTU - Después de una venta
+### 1️⃣ Factura VeriFACTU (en desarrollo) - Después de una venta
 ```python
 # En la función pagar() de ventas.py
 from facturas_verifactu import FacturaVeriFACTU

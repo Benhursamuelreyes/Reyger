@@ -1,8 +1,8 @@
 """Perfil fiscal y de contacto de la empresa (singleton en BD).
 
 La tabla ``business_profile`` contiene una única fila (id=1) con los
-datos necesarios para facturas, tickets, albaranes y el cumplimiento
-VeriFactu (NIF, actividad económica, número de series, etc.).
+datos necesarios para facturas, tickets, albaranes y VeriFactu (en
+desarrollo) (NIF, actividad económica, número de series, etc.).
 """
 
 from ..core import db

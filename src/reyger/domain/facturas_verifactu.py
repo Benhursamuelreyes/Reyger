@@ -1,6 +1,6 @@
 """
-Módulo para generación de facturas en formato VeriFACTU conforme a la normativa 
-de la Agencia Tributaria Española (Hacienda).
+Módulo para generación de facturas en formato VeriFACTU (en desarrollo, no apto
+para facturación real: no cumple todavía el RD 1007/2023).
 
 Requisitos:
 - pip install qrcode[pil]
@@ -25,7 +25,7 @@ log = logging.getLogger(__name__)
 class FacturaVeriFACTU:
     """
     Clase para generar facturas en formato VeriFACTU.
-    Cumple con la normativa de la Agencia Tributaria española.
+    En desarrollo: no cumple todavía la normativa de la Agencia Tributaria.
     """
     
     def __init__(self, config_manager=None):
@@ -78,7 +78,7 @@ class FacturaVeriFACTU:
         return self.pdf.generar(
             output_path=output_path,
             titulo_documento=bp.nombre_empresa(),
-            subtitulo_documento="FACTURA VeriFACTU",
+            subtitulo_documento="FACTURA",
             numero=numero_factura,
             fecha=fecha,
             cliente_nombre=nombre_receptor,
@@ -90,11 +90,6 @@ class FacturaVeriFACTU:
             total=total,
             codigo_qr=codigo_qr,
             campos_firma=False,
-            pie_legal=(
-                "<i>Esta factura cumple con los requisitos del artículo 34 de la Ley 37/1992, de 28 de diciembre, "
-                "del Impuesto sobre el Valor Añadido. Factura emitida según la normativa de la Agencia Tributaria española. "
-                "Registro de Facturas de Ingresos disponible en la empresa.</i>"
-            ),
         )
     
     def _crear_codigo_qr(self, numero_factura, fecha, nif_emisor, nif_receptor, total):

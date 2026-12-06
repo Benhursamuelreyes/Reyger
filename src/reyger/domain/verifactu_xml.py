@@ -1,11 +1,12 @@
 """Generación XML para el envío de facturas a la AEAT (VeriFactu).
 
-Genera XML conforme al esquema ``SuministroInformacion.xsd`` de la
-Agencia Tributaria, listo para su envío mediante el web service
+Genera XML basado en el esquema ``SuministroInformacion.xsd`` de la
+Agencia Tributaria (en desarrollo: no válido todavía para su envío),
+pensado para su envío mediante el web service
 ``SistemaFacturacion`` (operación ``RegFactuSistemaFacturacion``).
 
-No requiere firma electrónica: los sistemas VERI*FACTU están exentos
-de firma digital según la normativa vigente.
+No lleva firma electrónica. En desarrollo: no apto para facturación
+real.
 """
 
 import csv

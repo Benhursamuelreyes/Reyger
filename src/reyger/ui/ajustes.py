@@ -627,7 +627,7 @@ class Ajustes(tk.Frame):
         """Crea la sección de configuración y exportación VeriFactu (AEAT)."""
         frame = tk.LabelFrame(
             parent,
-            text="VeriFactu (AEAT)",
+            text="VeriFactu (AEAT) (en desarrollo)",
             bg=self.colors["bg_principal"],
             fg=self.colors["fg_texto"],
             font=f"sans {self.config_manager.get_tamaño_fuente('subtitulo')} bold",
@@ -645,7 +645,7 @@ class Ajustes(tk.Frame):
         tk.Checkbutton(
             fila_activa,
             variable=self.verifactu_var,
-            text="Activar integración / soporte VeriFactu",
+            text="Activar integración / soporte VeriFactu (en desarrollo)",
             bg=self.colors["bg_principal"],
             fg=self.colors["fg_texto"],
             activebackground=self.colors["bg_principal"],
@@ -700,7 +700,7 @@ class Ajustes(tk.Frame):
 
         btn_xml = tk.Button(
             frame_botones,
-            text="Exportar XML (AEAT)",
+            text="Exportar XML\n(experimental,\nno válido para la AEAT)",
             bg="#0078D4",
             fg="white",
             font=f"sans {self.config_manager.get_tamaño_fuente()} bold",
@@ -766,9 +766,9 @@ class Ajustes(tk.Frame):
         from ..domain import verifactu_xml as vx
 
         ruta = fd.asksaveasfilename(
-            title="Exportar XML VeriFactu",
+            title="Exportar XML VeriFactu (experimental, no válido para la AEAT)",
             defaultextension=".xml",
-            filetypes=[("XML AEAT", "*.xml")],
+            filetypes=[("XML experimental, no válido para la AEAT", "*.xml")],
             initialfile="envio_verifactu.xml",
         )
         if not ruta:

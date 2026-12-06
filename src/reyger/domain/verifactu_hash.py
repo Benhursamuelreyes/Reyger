@@ -1,4 +1,4 @@
-"""Motor de hashing SHA-256 conforme a las especificaciones AEAT VeriFactu.
+"""Motor de hashing SHA-256 según las especificaciones AEAT VeriFactu (en desarrollo).
 
 Implementa el cálculo de huellas digitales (``Huella``) según la
 especificación v0.1.2 (27/08/2024) de la Agencia Tributaria.

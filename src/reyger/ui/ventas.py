@@ -1196,10 +1196,7 @@ class Ventas(tk.Frame):
             marca_agua=marca_agua,
             pie_legal=(
                 "<i>Documento sin validez fiscal: no es una factura emitida.</i>"
-                if marca_agua else
-                "<i>Esta factura cumple con los requisitos del artículo 34 de "
-                "la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el "
-                "Valor Añadido. Registro de Facturas disponible en la empresa.</i>"
+                if marca_agua else None
             ),
         )
 
